@@ -1,0 +1,5 @@
+# Cachés Python
+__pycache__/
+*.pyc
+# DB local
+chat.db
